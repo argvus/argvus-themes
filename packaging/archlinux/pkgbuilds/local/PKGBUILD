@@ -13,7 +13,7 @@ depends=(
   'argvus-theme-gruvbox-dark' 'argvus-theme-gruvbox-high-dark' 'argvus-theme-gruvbox-light'
   'argvus-theme-iris-light' 'argvus-theme-lady-mist' 'argvus-theme-matrix'
   'argvus-theme-monokai-dark' 'argvus-theme-nord-light' 'argvus-theme-obsidian-light'
-  'argvus-theme-one-dark' 'argvus-theme-one-light' 'argvus-theme-porcelain-light'
+  'argvus-theme-one-dark' 'argvus-theme-one-light' 'argvus-theme-pewter-light' 'argvus-theme-porcelain-light'
   'argvus-theme-rose-pine' 'argvus-theme-saffron-light' 'argvus-theme-silver-dark'
   'argvus-theme-slate-dark' 'argvus-theme-solarized-light' 'argvus-theme-solitude'
   'argvus-theme-sunset' 'argvus-theme-tokyo-night' 'argvus-theme-universe'
