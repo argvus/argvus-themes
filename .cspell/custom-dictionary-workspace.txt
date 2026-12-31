@@ -46,3 +46,5 @@ srcinfo
 mapfile
 orbitbits
 ORBITBITS
+checkdepends
+metapackage
